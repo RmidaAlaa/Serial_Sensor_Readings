@@ -55,7 +55,7 @@ background-color: rgb(252, 252, 252);</string>
     <property name="frameShadow">
      <enum>QFrame::Raised</enum>
     </property>
-    <widget class="QLabel" name="kumuluslogo">
+    <widget class="QLabel" name="headerLogo">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -86,7 +86,7 @@ color: #2E279D;
 font: 90 20pt &quot;Waree&quot;;</string>
      </property>
      <property name="text">
-      <string>Kumulus  Sensor Calibrating </string>
+      <string>Sensor Calibrating </string>
      </property>
     </widget>
    </widget>

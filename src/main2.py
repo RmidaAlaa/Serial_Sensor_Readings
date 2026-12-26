@@ -92,11 +92,11 @@ class Ui_MainWindow(object):
         self.header.setFrameShape(QtWidgets.QFrame.StyledPanel)
         self.header.setFrameShadow(QtWidgets.QFrame.Raised)
         self.header.setObjectName("header")
-        self.kumuluslogo = QtWidgets.QLabel(self.header)
-        self.kumuluslogo.setGeometry(QtCore.QRect(10, 0, 261, 161))
-        self.kumuluslogo.setText("")
-        self.kumuluslogo.setPixmap(QtGui.QPixmap("../../../Downloads/index.png"))
-        self.kumuluslogo.setObjectName("kumuluslogo")
+        self.headerLogo = QtWidgets.QLabel(self.header)
+        self.headerLogo.setGeometry(QtCore.QRect(10, 0, 261, 161))
+        self.headerLogo.setText("")
+        self.headerLogo.setPixmap(QtGui.QPixmap("../../../Downloads/index.png"))
+        self.headerLogo.setObjectName("headerLogo")
         self.APPTitle = QtWidgets.QLabel(self.header)
         self.APPTitle.setGeometry(QtCore.QRect(390, 30, 411, 61))
         self.APPTitle.setStyleSheet("font: 75 11pt \"Ubuntu Condensed\";\n"
@@ -319,7 +319,7 @@ class Ui_MainWindow(object):
     def retranslateUi(self, MainWindow):
         _translate = QtCore.QCoreApplication.translate
         MainWindow.setWindowTitle(_translate("MainWindow", "MainWindow"))
-        self.APPTitle.setText(_translate("MainWindow", "Kumulus  Sensor Calibrating "))
+        self.APPTitle.setText(_translate("MainWindow", "Sensor Calibrating "))
         self.startButton.setText(_translate("MainWindow", "Start"))
         self.stopButton.setText(_translate("MainWindow", "Stop | Save"))
         self.SensoHeader.setText(_translate("MainWindow", "Sensor"))

@@ -1,6 +1,6 @@
 # Serial Sensor Readings (Sensor Calibration Tool)
 
-> A PyQt5 desktop tool that reads `SENSOR:value` lines from a microcontroller over a serial port, shows the latest value of each sensor with a timestamp, and saves every sensor's history to its own CSV file, used to log readings while calibrating the KumulusOne machine's sensors.
+> A PyQt5 desktop tool that reads `SENSOR:value` lines from a microcontroller over a serial port, shows the latest value of each sensor with a timestamp, and saves every sensor's history to its own CSV file, used to log readings while calibrating the sensors of an industrial machine.
 
 ## What it does
 
@@ -9,7 +9,7 @@
 - Each line `SENSOR:value` updates (or creates) a row with the sensor name, its latest value and the time it arrived. A Qt signal carries each line from the worker thread to the UI.
 - **Stop | Save** stops the thread and writes one `<SENSOR>.csv` per sensor, with `values` and `time` columns, to the current folder. Sample output: `packages/TT1.csv` … `TT4.csv`.
 
-The window title is "Kumulus Sensor Calibrating". The input format matches the sensor report of [FreeRtos_STM_Application](https://github.com/RmidaAlaa/FreeRtos_STM_Application) (`TT1:24.00`, `WL:3.71`, …).
+The window title is "Sensor Calibrating". The input format matches the sensor report of [FreeRtos_STM_Application](https://github.com/RmidaAlaa/FreeRtos_STM_Application) (`TT1:24.00`, `WL:3.71`, …).
 
 ## Architecture
 
