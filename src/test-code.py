@@ -1,3 +1,4 @@
+# Author: Ala Rmida
 import sys
 from Ui_test_scene import Ui_MainWindow
 from PyQt5.QtCore import Qt, pyqtSlot

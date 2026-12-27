@@ -1,3 +1,4 @@
+# Adapted by Ala Rmida from the AnalogPlot example by Mahesh Venkitachalam
 import sys, serial, argparse
 import numpy as np
 from time import sleep

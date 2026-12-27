@@ -1,3 +1,4 @@
+# Author: Ala Rmida
 import sys
 sys.path.append("../")
 from packages.serialCom import SerialCom
